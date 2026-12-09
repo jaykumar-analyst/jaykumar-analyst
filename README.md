@@ -23,7 +23,7 @@ I am an aspiring Data Analyst with a background in Computer Engineering. I enjoy
 
 ## 📈 GitHub Statistics
 
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=jaykumar-analyst&show_icons=true&hide_title=true)
+![GitHub Stats](https://github-stats-extended.vercel.app/api?username=jaykumar-analyst&show_icons=true&hide_title=true)
 
 ![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=jaykumar-analyst&layout=compact)
 
