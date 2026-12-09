@@ -46,14 +46,14 @@ These are descriptive patterns in the analyzed dataset; they do not prove causat
 
 [Open project documentation](https://github.com/jaykumar-analyst/jaykumar-analyst/tree/main/projects/Olist-Ecommerce-Analysis)
 
-Analyzed the Brazilian Olist e-commerce dataset using Excel worksheets, PivotTables, PivotCharts, and a KPI dashboard.
+Analyzed the Brazilian Olist e-commerce dataset using Excel worksheets, PivotTables, PivotCharts, and an Excel KPI dashboard.
 
 **Tools:** Microsoft Excel, PivotTables, PivotCharts
 
 **Project coverage:**
 - Orders, customers, products, sellers, payments, and reviews
 - Sales, payment, category, state, and monthly analysis
-- KPI reporting and dashboard presentation
+- KPI reporting and Excel dashboard presentation
 
 **Recorded workbook KPIs:**
 - 99,441 unique orders
@@ -62,13 +62,13 @@ Analyzed the Brazilian Olist e-commerce dataset using Excel worksheets, PivotTab
 - 4.09 average review score
 - 12.09 average delivery days (workbook-reported; validation not completed)
 
-**Repository note:** The original XLSB workbook is approximately 120.34 MB and is maintained separately. The GitHub project contains documentation and analysis notes; dashboard screenshots are planned.
+**Project scope:** This is an Excel-based analysis and dashboard project. It does not include a Power BI dashboard. The original XLSB workbook is approximately 120.34 MB and is maintained separately; the GitHub project contains documentation and analysis notes.
 
 ### 3. E-Commerce Business Dashboard — Power BI
 
 [Open project documentation](projects/Power-BI-Ecommerce-Dashboard/README.md)
 
-A completed interactive Power BI report with six pages:
+A separate, completed interactive Power BI report with six pages:
 - Executive Overview
 - Product Analysis
 - Customer Analysis
