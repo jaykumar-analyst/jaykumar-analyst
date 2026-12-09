@@ -11,9 +11,20 @@
 | Average review score | 4.09 |
 | Average delivery days | 12.09 |
 
-## Validation note
+## Verified business insights
 
-Delivery-duration validation was recorded as `not_checked`. The average delivery-days result is therefore presented as a workbook-reported KPI and has not been independently validated here.
+1. **Credit cards are the largest payment method by payment value.** The payment pivot reports R$12,542,084.19 for credit cards out of R$16,008,872.12 total payment value (78.3%).
+2. **Five-star reviews are the largest review group.** The review pivot reports 57,328 five-star reviews out of 99,224 reviews (57.8%).
+3. **São Paulo (SP) leads the state sales summary.** Its sum of item price is R$5,202,955.05 out of R$11,949,880.06 in that pivot (43.5%).
+4. **Health & beauty is the top category in the category sales pivot.** Its sum of item price is R$1,258,681.34, the highest category value shown.
+5. **Average delivery time is 12.09 days** in the workbook's delivery analysis.
+
+## Validation and interpretation notes
+
+- Delivery-duration validation was recorded as `not_checked`. The 12.09-day result is a workbook-reported KPI and has not been independently validated here.
+- Monetary amounts are reported in Brazilian reais (R$), consistent with the Brazilian Olist dataset.
+- The state and category figures come from separate PivotTable summaries; their totals should not be compared directly.
+- These are descriptive findings from the workbook and do not establish causation.
 
 ## Analysis areas present in the workbook
 
@@ -25,7 +36,3 @@ Delivery-duration validation was recorded as `not_checked`. The average delivery
 - Sales by state and monthly sales
 - Review score analysis
 - Delivery-time analysis
-
-## Business insights
-
-Add 3–5 insights only after checking the actual PivotTable/dashboard results. For each insight, record the metric, segment, and value. Avoid implying that a descriptive relationship proves causation.
