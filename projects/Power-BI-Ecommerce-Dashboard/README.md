@@ -2,7 +2,7 @@
 
 ## Project overview
 
-A completed Power BI e-commerce dashboard project designed to explore business performance through interactive report pages.
+A completed interactive Power BI e-commerce dashboard project designed to explore business performance across six report pages.
 
 ## Tools
 
@@ -11,8 +11,6 @@ A completed Power BI e-commerce dashboard project designed to explore business p
 - Data visualization and interactive reporting
 
 ## Report pages
-
-The report contains six pages:
 
 1. **Executive Overview** — high-level business performance overview.
 2. **Product Analysis** — product, category, and brand analysis.
@@ -30,9 +28,25 @@ The report contains six pages:
 - Slicers for interactive filtering
 - Page navigation
 
-## Project files and evidence
+## Dashboard screenshots
 
-The project is documented here as a completed Power BI dashboard. The original PBIX file, screenshots, dataset name, and exact KPI values have not been added to this GitHub project yet.
+Screenshots for the six report pages will be displayed here after they are uploaded to the `images/` folder:
+
+| Report page | Preview |
+|---|---|
+| Executive Overview | `images/01-executive-overview.png` |
+| Product Analysis | `images/02-product-analysis.png` |
+| Customer Analysis | `images/03-customer-analysis.png` |
+| Sales Analysis | `images/04-sales-analysis.png` |
+| Geography | `images/05-geography.png` |
+| Report & Insight | `images/06-report-insight.png` |
+
+## Project files
+
+- `README.md` — project overview and report documentation
+- `images/` — dashboard screenshots (to be uploaded)
+
+**Note:** The PBIX report file is not currently included in this GitHub project. The six-page dashboard is documented above; no dataset name or KPI values are stated here because they have not yet been verified for this repository.
 
 ## Author
 
