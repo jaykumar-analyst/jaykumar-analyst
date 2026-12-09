@@ -39,6 +39,16 @@ The following values were recorded during the project review:
 
 **Validation note:** Delivery-duration validation was marked as `not_checked`. The average delivery-days figure is presented as a workbook-reported KPI, not as an independently validated metric.
 
+## Key business insights
+
+1. **Credit cards lead payment value:** R$12,542,084.19 out of R$16,008,872.12 total payment value (78.3%) in the payment PivotTable.
+2. **Five-star reviews are the largest review group:** 57,328 out of 99,224 reviews (57.8%).
+3. **São Paulo leads the state sales summary:** R$5,202,955.05 in item price, or 43.5% of the state-summary total.
+4. **Health & beauty is the top category** in the category sales PivotTable, with R$1,258,681.34 in item price.
+5. **Average delivery time:** 12.09 days as reported by the workbook; this metric has not been independently validated.
+
+These are descriptive findings from the workbook and do not establish causation. State and category figures come from separate PivotTable summaries and their totals should not be compared directly. See [detailed KPI and insight notes](docs/insights-summary.md).
+
 ## Dashboard
 
 The original Excel Binary Workbook (`.xlsb`) is approximately 120.34 MB. It is not included in this GitHub project because it exceeds GitHub's regular 100 MB per-file limit.
@@ -47,7 +57,7 @@ The original workbook is kept separately to preserve its PivotTables, caches, an
 
 ## Repository contents
 
-- `README.md` — project overview and KPI summary
+- `README.md` — project overview, KPI summary, and business insights
 - `docs/insights-summary.md` — recorded KPI and analysis notes
 - `images/` — dashboard and chart screenshots (to be added)
 
