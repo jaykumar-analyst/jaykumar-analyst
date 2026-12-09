@@ -64,10 +64,25 @@ Analyzed the Brazilian Olist e-commerce dataset using Excel worksheets, PivotTab
 
 **Repository note:** The original XLSB workbook is approximately 120.34 MB and is maintained separately. The GitHub project contains documentation and analysis notes; dashboard screenshots are planned.
 
+### 3. E-Commerce Business Dashboard — Power BI
+
+[Open project documentation](projects/Power-BI-Ecommerce-Dashboard/README.md)
+
+A completed interactive Power BI report with six pages:
+- Executive Overview
+- Product Analysis
+- Customer Analysis
+- Sales Analysis
+- Geography
+- Report & Insight
+
+**Features:** KPI cards, revenue and profit trends, Top 10 analysis, category/brand/country analysis, slicers, and page navigation.
+
+The PBIX file and dashboard screenshots have not yet been added to this GitHub project.
+
 ## Other skills and learning
 
 - SQL querying and relational database concepts
-- Power BI dashboard development and DAX
 - Exploratory Data Analysis and business KPI interpretation
 - Git and GitHub project documentation
 
