@@ -55,6 +55,10 @@ The original Excel Binary Workbook (`.xlsb`) is approximately 120.34 MB. It is n
 
 The original workbook is kept separately to preserve its PivotTables, caches, and dashboard interactivity. Dashboard screenshots will be added to the `images/` folder after export from Excel.
 
+### Dashboard Preview
+
+*Dashboard screenshots will be added here.*
+
 ## Repository contents
 
 - `README.md` — project overview, KPI summary, and business insights
