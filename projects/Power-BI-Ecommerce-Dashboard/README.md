@@ -30,23 +30,32 @@ A completed interactive Power BI e-commerce dashboard project designed to explor
 
 ## Dashboard screenshots
 
-Screenshots for the six report pages will be displayed here after they are uploaded to the `images/` folder:
+Six screenshots have been uploaded. They are displayed below in the order they were uploaded; please confirm that this order matches the report page order.
 
-| Report page | Preview |
-|---|---|
-| Executive Overview | `images/01-executive-overview.png` |
-| Product Analysis | `images/02-product-analysis.png` |
-| Customer Analysis | `images/03-customer-analysis.png` |
-| Sales Analysis | `images/04-sales-analysis.png` |
-| Geography | `images/05-geography.png` |
-| Report & Insight | `images/06-report-insight.png` |
+### Screenshot 1
+![Power BI dashboard screenshot 1](images/Screenshot%202026-12-09%20114700.png)
+
+### Screenshot 2
+![Power BI dashboard screenshot 2](images/Screenshot%202026-12-09%20114732.png)
+
+### Screenshot 3
+![Power BI dashboard screenshot 3](images/Screenshot%202026-12-09%20114754.png)
+
+### Screenshot 4
+![Power BI dashboard screenshot 4](images/Screenshot%202026-12-09%20114816.png)
+
+### Screenshot 5
+![Power BI dashboard screenshot 5](images/Screenshot%202026-12-09%20114836.png)
+
+### Screenshot 6
+![Power BI dashboard screenshot 6](images/Screenshot%202026-12-09%20114858.png)
 
 ## Project files
 
 - `README.md` — project overview and report documentation
-- `images/` — dashboard screenshots (to be uploaded)
+- `images/` — six dashboard screenshots
 
-**Note:** The PBIX report file is not currently included in this GitHub project. The six-page dashboard is documented above; no dataset name or KPI values are stated here because they have not yet been verified for this repository.
+**Note:** The PBIX report file is not currently included in this GitHub project. No dataset name or KPI values are stated here because they have not yet been verified for this repository.
 
 ## Author
 
