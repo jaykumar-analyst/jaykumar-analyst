@@ -1,6 +1,6 @@
 # Olist E-commerce Analysis (Excel)
 
-An e-commerce data analysis project using Microsoft Excel. The workbook contains source-data worksheets, analysis worksheets, PivotTable-based summaries, and a KPI dashboard.
+An e-commerce data analysis project using Microsoft Excel. The workbook contains source-data worksheets, analysis worksheets, PivotTable-based summaries, and an Excel KPI dashboard. This project does not include a Power BI dashboard.
 
 ## Project overview
 
@@ -50,6 +50,8 @@ The following values were recorded during the project review:
 These are descriptive findings from the workbook and do not establish causation. State and category figures come from separate PivotTable summaries and their totals should not be compared directly. See [detailed KPI and insight notes](docs/insights-summary.md).
 
 ## Dashboard
+
+The project dashboard was created in Microsoft Excel, not Power BI.
 
 The original Excel Binary Workbook (`.xlsb`) is approximately 120.34 MB. It is not included in this GitHub project because it exceeds GitHub's regular 100 MB per-file limit.
 
