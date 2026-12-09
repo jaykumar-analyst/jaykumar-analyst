@@ -21,6 +21,12 @@ I am an aspiring Data Analyst with a background in Computer Engineering. I enjoy
 - Created visualizations with Matplotlib and Seaborn.
 - Prepared CSV summary files to communicate churn patterns and segment-level findings.
 
+### [Olist E-commerce Analysis (Excel)](https://github.com/jaykumar-analyst/jaykumar-analyst/tree/main/projects/Olist-Ecommerce-Analysis)
+- Analyzed Olist e-commerce data using Microsoft Excel.
+- Prepared KPI summaries for orders, customers, products, reviews, and delivery time.
+- Built worksheet-based analysis and a KPI dashboard with PivotTables.
+- The original interactive workbook is maintained separately because of its large file size.
+
 ## 📈 GitHub Statistics
 
 ![GitHub Stats](https://github-stats-extended.vercel.app/api?username=jaykumar-analyst&show_icons=true&hide_title=true)
