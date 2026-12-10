@@ -36,7 +36,7 @@ GitHub cannot preview PBIX files in the browser. Download the file and open it w
 
 ## Dataset source and files
 
-The six CSV files used in this project were downloaded from **Kaggle**. The original Kaggle dataset page URL is currently unavailable, so the original uploader and dataset licence have not been independently verified. No unverified source link or uploader credit is included.
+**Dataset Source:** CSV files downloaded from Kaggle. The original dataset URL and licence have not been independently verified.
 
 The six CSV files used for this project are available in the [data folder](data/):
 
