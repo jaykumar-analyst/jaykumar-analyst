@@ -30,25 +30,25 @@ A completed interactive Power BI e-commerce dashboard project designed to explor
 
 ## Dashboard screenshots
 
-Six screenshots have been uploaded. They are displayed below in the order they were uploaded; please confirm that this order matches the report page order.
+The six screenshots are displayed in the same order as the six report pages.
 
-### Screenshot 1
-![Power BI dashboard screenshot 1](images/Screenshot%202026-12-09%20114700.png)
+### Executive Overview
+![Executive Overview dashboard screenshot](images/Screenshot%202026-12-09%20114700.png)
 
-### Screenshot 2
-![Power BI dashboard screenshot 2](images/Screenshot%202026-12-09%20114732.png)
+### Product Analysis
+![Product Analysis dashboard screenshot](images/Screenshot%202026-12-09%20114732.png)
 
-### Screenshot 3
-![Power BI dashboard screenshot 3](images/Screenshot%202026-12-09%20114754.png)
+### Customer Analysis
+![Customer Analysis dashboard screenshot](images/Screenshot%202026-12-09%20114754.png)
 
-### Screenshot 4
-![Power BI dashboard screenshot 4](images/Screenshot%202026-12-09%20114816.png)
+### Sales Analysis
+![Sales Analysis dashboard screenshot](images/Screenshot%202026-12-09%20114816.png)
 
-### Screenshot 5
-![Power BI dashboard screenshot 5](images/Screenshot%202026-12-09%20114836.png)
+### Geography
+![Geography dashboard screenshot](images/Screenshot%202026-12-09%20114836.png)
 
-### Screenshot 6
-![Power BI dashboard screenshot 6](images/Screenshot%202026-12-09%20114858.png)
+### Report & Insight
+![Report & Insight dashboard screenshot](images/Screenshot%202026-12-09%20114858.png)
 
 ## Project files
 
