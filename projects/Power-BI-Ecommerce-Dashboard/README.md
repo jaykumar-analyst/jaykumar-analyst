@@ -34,9 +34,15 @@ A completed interactive Power BI e-commerce dashboard project designed to explor
 
 GitHub cannot preview PBIX files in the browser. Download the file and open it with Microsoft Power BI Desktop.
 
-## Dataset files
+## Dataset source and files
 
-The six CSV files used for the project are available in the [data folder](data/):
+The project uses the **Global Electronics Retailer** dataset, obtained from Kaggle.
+
+- [Original Kaggle dataset — Global Electronics Retailer](https://www.kaggle.com/datasets/khaledxbenali/global-electronics-retailer)
+- Kaggle uploader: **khaledxbenali**
+- The dataset is also commonly attributed to **Maven Analytics**.
+
+The six CSV files used for this project are available in the [data folder](data/):
 
 - [Customers.csv](data/Customers.csv)
 - [Data_Dictionary.csv](data/Data_Dictionary.csv)
@@ -45,7 +51,7 @@ The six CSV files used for the project are available in the [data folder](data/)
 - [Sales.csv](data/Sales.csv)
 - [Stores.csv](data/Stores.csv)
 
-Please use the dataset files only in accordance with their original licence and ensure no private or personally identifiable customer information is published.
+Please check the Kaggle dataset page for its current licence and follow its redistribution terms.
 
 ## Dashboard screenshots
 
