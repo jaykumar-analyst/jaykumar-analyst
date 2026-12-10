@@ -34,6 +34,19 @@ A completed interactive Power BI e-commerce dashboard project designed to explor
 
 GitHub cannot preview PBIX files in the browser. Download the file and open it with Microsoft Power BI Desktop.
 
+## Dataset files
+
+The six CSV files used for the project are available in the [data folder](data/):
+
+- [Customers.csv](data/Customers.csv)
+- [Data_Dictionary.csv](data/Data_Dictionary.csv)
+- [Exchange_Rates.csv](data/Exchange_Rates.csv)
+- [Products.csv](data/Products.csv)
+- [Sales.csv](data/Sales.csv)
+- [Stores.csv](data/Stores.csv)
+
+Please use the dataset files only in accordance with their original licence and ensure no private or personally identifiable customer information is published.
+
 ## Dashboard screenshots
 
 The six screenshots are displayed in the same order as the six report pages.
@@ -59,6 +72,7 @@ The six screenshots are displayed in the same order as the six report pages.
 ## Project files
 
 - `project.pbix` — downloadable Power BI report
+- `data/` — six source CSV files
 - `README.md` — project overview and report documentation
 - `images/` — six dashboard screenshots
 
