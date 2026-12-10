@@ -24,7 +24,7 @@ I am an aspiring Data Analyst with a background in Computer Engineering. I use P
 
 [Open project repository](https://github.com/jaykumar-analyst/Customer-Churn-Analysis)
 
-Analyzed customer churn patterns and compared customer groups using Python.
+Explored customer churn and retention patterns using Python, comparing churn rates across contract, tenure, satisfaction, payment method, and customer segments.
 
 **Tools:** Python, Pandas, NumPy, Matplotlib, Seaborn
 
