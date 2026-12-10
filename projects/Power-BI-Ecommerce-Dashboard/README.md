@@ -28,6 +28,12 @@ A completed interactive Power BI e-commerce dashboard project designed to explor
 - Slicers for interactive filtering
 - Page navigation
 
+## Download the Power BI report
+
+[Download the Power BI dashboard (.pbix)](project.pbix)
+
+GitHub cannot preview PBIX files in the browser. Download the file and open it with Microsoft Power BI Desktop.
+
 ## Dashboard screenshots
 
 The six screenshots are displayed in the same order as the six report pages.
@@ -52,10 +58,9 @@ The six screenshots are displayed in the same order as the six report pages.
 
 ## Project files
 
+- `project.pbix` — downloadable Power BI report
 - `README.md` — project overview and report documentation
 - `images/` — six dashboard screenshots
-
-**Note:** The PBIX report file is not currently included in this GitHub project. No dataset name or KPI values are stated here because they have not yet been verified for this repository.
 
 ## Author
 
