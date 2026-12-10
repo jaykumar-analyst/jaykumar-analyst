@@ -20,7 +20,12 @@ A completed interactive Power BI report with six pages, a downloadable PBIX file
 - Includes KPI cards, trends, Top 10 analysis, slicers, and page navigation.
 - The original Kaggle dataset page URL is unavailable; the README transparently notes that the uploader and licence have not been independently verified.
 
-## More projects
+### [Customer Churn Analysis — Python](https://github.com/jaykumar-analyst/Customer-Churn-Analysis)
 
-- [Customer Churn Analysis — Python](https://github.com/jaykumar-analyst/Customer-Churn-Analysis): a separate repository containing the notebook, visualizations, and CSV analysis outputs.
+A separate GitHub repository containing the Customer Churn Analysis project.
+
+- Notebook: customer churn and retention analysis using Python.
+- Tools: Python, Pandas, NumPy, Matplotlib, and Seaborn.
+- Includes analysis outputs, segment summaries, CSV files, and selected visualizations.
+- [Open the Customer Churn Analysis repository](https://github.com/jaykumar-analyst/Customer-Churn-Analysis)
 
