@@ -78,7 +78,7 @@ A separate, completed interactive Power BI report with six pages:
 
 **Features:** KPI cards, revenue and profit trends, Top 10 analysis, category/brand/country analysis, slicers, and page navigation.
 
-The PBIX file and dashboard screenshots have not yet been added to this GitHub project.
+The project folder includes the downloadable PBIX report, six dashboard screenshots, and six CSV dataset files. GitHub cannot preview PBIX files in the browser; download the file and open it in Power BI Desktop.
 
 ## Other skills and learning
 
