@@ -62,7 +62,7 @@ Analyzed the Brazilian Olist e-commerce dataset using Excel worksheets, PivotTab
 - 4.09 average review score
 - 12.09 average delivery days (workbook-reported; validation not completed)
 
-**Project scope:** This is an Excel-based analysis and dashboard project. It does not include a Power BI dashboard. The original XLSB workbook is approximately 120.34 MB and is maintained separately; the GitHub project contains documentation and analysis notes.
+**Project scope:** This is an Excel-based analysis and dashboard project. It does not include a Power BI dashboard. The original XLSB workbook is approximately 120.34 MB and is maintained separately; the GitHub project contains documentation, analysis notes, and an Excel dashboard screenshot.
 
 ### 3. E-Commerce Business Dashboard — Power BI
 
