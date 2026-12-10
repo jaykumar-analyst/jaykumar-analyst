@@ -36,11 +36,7 @@ GitHub cannot preview PBIX files in the browser. Download the file and open it w
 
 ## Dataset source and files
 
-The project uses the **Global Electronics Retailer** dataset, obtained from Kaggle.
-
-- [Original Kaggle dataset — Global Electronics Retailer](https://www.kaggle.com/datasets/khaledxbenali/global-electronics-retailer)
-- Kaggle uploader: **khaledxbenali**
-- The dataset is also commonly attributed to **Maven Analytics**.
+The six CSV files used in this project were downloaded from **Kaggle**. The original Kaggle dataset page URL is currently unavailable, so the original uploader and dataset licence have not been independently verified. No unverified source link or uploader credit is included.
 
 The six CSV files used for this project are available in the [data folder](data/):
 
@@ -49,9 +45,9 @@ The six CSV files used for this project are available in the [data folder](data/
 - [Exchange_Rates.csv](data/Exchange_Rates.csv)
 - [Products.csv](data/Products.csv)
 - [Sales.csv](data/Sales.csv)
-- [Stores.csv](data/Stores.csv)
+- [Stores.csv](data/Stores/)
 
-Please check the Kaggle dataset page for its current licence and follow its redistribution terms.
+Before redistributing these files, confirm the original dataset's licence and comply with its terms. Do not publish private or personally identifying customer information.
 
 ## Dashboard screenshots
 
