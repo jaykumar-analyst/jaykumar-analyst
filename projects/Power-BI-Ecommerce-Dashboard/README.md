@@ -45,7 +45,7 @@ The six CSV files used for this project are available in the [data folder](data/
 - [Exchange_Rates.csv](data/Exchange_Rates.csv)
 - [Products.csv](data/Products.csv)
 - [Sales.csv](data/Sales.csv)
-- [Stores.csv](data/Stores/)
+- [Stores.csv](data/Stores.csv)
 
 Before redistributing these files, confirm the original dataset's licence and comply with its terms. Do not publish private or personally identifying customer information.
 
