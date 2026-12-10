@@ -55,17 +55,19 @@ The project dashboard was created in Microsoft Excel, not Power BI.
 
 The original Excel Binary Workbook (`.xlsb`) is approximately 120.34 MB. It is not included in this GitHub project because it exceeds GitHub's regular 100 MB per-file limit.
 
-The original workbook is kept separately to preserve its PivotTables, caches, and dashboard interactivity. Dashboard screenshots will be added to the `images/` folder after export from Excel.
+The original workbook is kept separately to preserve its PivotTables, caches, and dashboard interactivity.
 
 ### Dashboard Preview
 
-*Dashboard screenshots will be added here.*
+![Olist Excel dashboard screenshot](images/Screenshot%202026-12-09%20112831.png)
+
+[View the dashboard screenshot](images/Screenshot%202026-12-09%20112831.png).
 
 ## Repository contents
 
-- `README.md` — project overview, KPI summary, and business insights
+- `README.md` — project overview, KPI summary, business insights, and dashboard preview
 - `docs/insights-summary.md` — recorded KPI and analysis notes
-- `images/` — dashboard and chart screenshots (to be added)
+- `images/` — dashboard screenshot
 
 ## Analysis areas
 
