@@ -22,10 +22,10 @@ A completed interactive Power BI report with six pages, a downloadable PBIX file
 
 ### [Customer Churn Analysis — Python](https://github.com/jaykumar-analyst/Customer-Churn-Analysis)
 
-A separate GitHub repository containing the Customer Churn Analysis project.
+A Python-based customer churn and retention analysis exploring churn patterns across contract, tenure, satisfaction, and payment groups.
 
-- Notebook: customer churn and retention analysis using Python.
 - Tools: Python, Pandas, NumPy, Matplotlib, and Seaborn.
-- Includes analysis outputs, segment summaries, CSV files, and selected visualizations.
+- Includes exploratory analysis, customer segment comparisons, CSV summaries, and selected visualizations.
+- Highlights groups with comparatively higher churn rates to support further retention investigation.
 - [Open the Customer Churn Analysis repository](https://github.com/jaykumar-analyst/Customer-Churn-Analysis)
 
