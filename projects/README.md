@@ -28,3 +28,12 @@ A Python-based customer churn and retention analysis exploring churn patterns ac
 - Includes exploratory analysis, customer segment comparisons, CSV summaries, and selected visualizations.
 - Highlights groups with comparatively higher churn rates to support further retention investigation.
 - [Open the Customer Churn Analysis repository](https://github.com/jaykumar-analyst/Customer-Churn-Analysis)
+
+### [Student Management System — Python](Student-Management-System/README.md)
+
+A command-line Python application for managing student records, entering marks, generating results, and producing class reports.
+
+- Features: add, view, search, update, and delete student records with input validation.
+- Generates individual results and class-level summaries.
+- Saves and loads student data locally in JSON format.
+- [Open the Student Management System project](Student-Management-System/README.md)
