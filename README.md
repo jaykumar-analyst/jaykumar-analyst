@@ -80,6 +80,16 @@ A separate, completed interactive Power BI report with six pages:
 
 The project folder includes the downloadable PBIX report, six dashboard screenshots, and six CSV dataset files. GitHub cannot preview PBIX files in the browser; download the file and open it in Power BI Desktop.
 
+### 4. Student Management System — Python
+
+[Open project documentation](projects/Student-Management-System/README.md)
+
+A command-line Python application for managing student records and academic results.
+
+**Features:** Add, view, search, update, and delete student records; validate inputs; enter subject marks; generate individual results and class reports; and save/load records in JSON format.
+
+**Tools:** Python, JSON, standard library modules.
+
 ## Other skills and learning
 
 - SQL querying and relational database concepts
