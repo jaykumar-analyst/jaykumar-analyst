@@ -92,7 +92,7 @@ A command-line Python application for managing student records and academic resu
 
 **Tools:** Python, JSON, standard library modules.
 
-Automated unit tests are included. Execution and manual end-to-end verification are still pending, so no passing test result is claimed.
+Eight automated unit tests passed on GitHub Actions using Python 3.12. Manual end-to-end verification of the interactive menu and file save/load workflow is still pending.
 
 ## Other skills and learning
 
