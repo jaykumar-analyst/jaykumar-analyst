@@ -66,7 +66,7 @@ Analyzed the Brazilian Olist e-commerce dataset using Excel worksheets, PivotTab
 
 ### 3. E-Commerce Business Dashboard — Power BI
 
-[Open project documentation](projects/Power-BI-Ecommerce-Dashboard/README.md)
+[Open project repository](https://github.com/jaykumar-analyst/E-Commerce-Business-Dashboard)
 
 A separate, completed interactive Power BI report with six pages:
 - Executive Overview
@@ -78,7 +78,7 @@ A separate, completed interactive Power BI report with six pages:
 
 **Features:** KPI cards, revenue and profit trends, Top 10 analysis, category/brand/country analysis, slicers, and page navigation.
 
-The project folder includes the downloadable PBIX report, six dashboard screenshots, and six CSV dataset files. GitHub cannot preview PBIX files in the browser; download the file and open it in Power BI Desktop.
+The repository includes six dashboard screenshots and project documentation. The original PBIX and source CSV files are being kept separate until customer-level personal information is anonymized and dataset redistribution terms are checked.
 
 ### 4. Student Management System — Python
 
