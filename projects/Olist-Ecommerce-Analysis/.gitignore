@@ -1,6 +1,0 @@
-# Keep the large original Excel workbook outside this GitHub repository
-*.xlsb
-*.xlsx
-*.xlsm
-*.csv
-~$*
