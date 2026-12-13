@@ -40,7 +40,7 @@ Explored customer churn and retention patterns using Python, comparing churn rat
 - 0–12 months tenure group: 10.41% churn rate
 - High Risk segment: 12.62% churn rate
 
-These are descriptive patterns in the analyzed dataset; they do not prove causation. The repository contains a customer-level derived CSV, so its source, licence, and synthetic/anonymized status should be confirmed before redistribution.
+These are descriptive patterns in the analyzed dataset; they do not prove causation. The notebook uses a customer-level source dataset that is not included in the repository. Only aggregate analysis outputs are currently published; the dataset source and licence have not been independently verified.
 
 ### 2. Olist E-commerce Analysis — Excel
 
