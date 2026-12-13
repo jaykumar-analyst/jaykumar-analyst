@@ -40,11 +40,11 @@ Explored customer churn and retention patterns using Python, comparing churn rat
 - 0–12 months tenure group: 10.41% churn rate
 - High Risk segment: 12.62% churn rate
 
-These are descriptive patterns in the analyzed dataset; they do not prove causation.
+These are descriptive patterns in the analyzed dataset; they do not prove causation. The repository contains a customer-level derived CSV, so its source, licence, and synthetic/anonymized status should be confirmed before redistribution.
 
 ### 2. Olist E-commerce Analysis — Excel
 
-[Open project documentation](https://github.com/jaykumar-analyst/Olist-Ecommerce-Analysis)
+[Open project repository](https://github.com/jaykumar-analyst/Olist-Ecommerce-Analysis)
 
 Analyzed the Brazilian Olist e-commerce dataset using Excel worksheets, PivotTables, PivotCharts, and an Excel KPI dashboard.
 
@@ -68,7 +68,7 @@ Analyzed the Brazilian Olist e-commerce dataset using Excel worksheets, PivotTab
 
 [Open project repository](https://github.com/jaykumar-analyst/E-Commerce-Business-Dashboard)
 
-A separate, completed interactive Power BI report with six pages:
+An interactive Power BI report with six pages:
 - Executive Overview
 - Product Analysis
 - Customer Analysis
@@ -76,19 +76,23 @@ A separate, completed interactive Power BI report with six pages:
 - Geography
 - Report & Insight
 
+**Tools:** Power BI, DAX
+
 **Features:** KPI cards, revenue and profit trends, Top 10 analysis, category/brand/country analysis, slicers, and page navigation.
 
-The repository includes six dashboard screenshots and project documentation. The original PBIX and source CSV files are being kept separate until customer-level personal information is anonymized and dataset redistribution terms are checked.
+The public repository includes the PBIX report, six CSV data files, and six dashboard screenshots. The dataset source URL and redistribution licence have not been independently verified; check the dataset terms and ensure the data is safe to publish before reuse.
 
 ### 4. Student Management System — Python
 
-[Open project documentation](https://github.com/jaykumar-analyst/Student-Management-System)
+[Open project repository](https://github.com/jaykumar-analyst/Student-Management-System)
 
 A command-line Python application for managing student records and academic results.
 
 **Features:** Add, view, search, update, and delete student records; validate inputs; enter subject marks; generate individual results and class reports; and save/load records in JSON format.
 
 **Tools:** Python, JSON, standard library modules.
+
+Automated unit tests are included. Execution and manual end-to-end verification are still pending, so no passing test result is claimed.
 
 ## Other skills and learning
 
