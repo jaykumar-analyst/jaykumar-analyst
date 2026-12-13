@@ -4,7 +4,7 @@ This folder contains project documentation and supporting analysis notes.
 
 ## Projects
 
-### [Olist E-commerce Analysis — Excel](Olist-Ecommerce-Analysis/README.md)
+### [Olist E-commerce Analysis — Excel](https://github.com/jaykumar-analyst/Olist-Ecommerce-Analysis)
 
 Analysis of the Brazilian Olist e-commerce dataset using Excel, PivotTables, PivotCharts, and a KPI dashboard.
 
@@ -29,11 +29,11 @@ A Python-based customer churn and retention analysis exploring churn patterns ac
 - Highlights groups with comparatively higher churn rates to support further retention investigation.
 - [Open the Customer Churn Analysis repository](https://github.com/jaykumar-analyst/Customer-Churn-Analysis)
 
-### [Student Management System — Python](Student-Management-System/README.md)
+### [Student Management System — Python](https://github.com/jaykumar-analyst/Student-Management-System)
 
 A command-line Python application for managing student records, entering marks, generating results, and producing class reports.
 
 - Features: add, view, search, update, and delete student records with input validation.
 - Generates individual results and class-level summaries.
 - Saves and loads student data locally in JSON format.
-- [Open the Student Management System project](Student-Management-System/README.md)
+- [Open the Student Management System project](https://github.com/jaykumar-analyst/Student-Management-System)
