@@ -12,9 +12,9 @@ Analysis of the Brazilian Olist e-commerce dataset using Excel, PivotTables, Piv
 - Includes recorded KPI results, documented business insights, and an Excel dashboard screenshot.
 - The original 120.34 MB XLSB workbook is maintained separately because it exceeds GitHub's regular 100 MB per-file limit.
 
-### [E-Commerce Business Dashboard — Power BI](Power-BI-Ecommerce-Dashboard/README.md)
+### [E-Commerce Business Dashboard — Power BI](https://github.com/jaykumar-analyst/E-Commerce-Business-Dashboard)
 
-A completed interactive Power BI report with six pages, a downloadable PBIX file, six dashboard screenshots, and six CSV dataset files.
+A completed interactive Power BI report with six pages and six dashboard screenshots. The PBIX and source CSV files are currently withheld from this public repository pending privacy and dataset-licence checks.
 
 - Focus areas: executive overview, products, customers, sales, geography, and report insights.
 - Includes KPI cards, trends, Top 10 analysis, slicers, and page navigation.
