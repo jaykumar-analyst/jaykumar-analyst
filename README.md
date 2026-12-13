@@ -55,5 +55,6 @@ Neotech Institute of Technology | 2020
 
 - **Email:** [jaypatel10613@gmail.com](mailto:jaypatel10613@gmail.com)
 - **GitHub:** [github.com/jaykumar-analyst](https://github.com/jaykumar-analyst)
+- **LinkedIn:** [linkedin.com/in/jay-patel-1b6203456](https://www.linkedin.com/in/jay-patel-1b6203456/)
 
 I am looking for an opportunity to apply my analytical skills, learn from real-world projects, and grow as a Data Analyst.
