@@ -44,7 +44,7 @@ These are descriptive patterns in the analyzed dataset; they do not prove causat
 
 ### 2. Olist E-commerce Analysis — Excel
 
-[Open project documentation](https://github.com/jaykumar-analyst/jaykumar-analyst/tree/main/projects/Olist-Ecommerce-Analysis)
+[Open project documentation](https://github.com/jaykumar-analyst/Olist-Ecommerce-Analysis)
 
 Analyzed the Brazilian Olist e-commerce dataset using Excel worksheets, PivotTables, PivotCharts, and an Excel KPI dashboard.
 
@@ -82,7 +82,7 @@ The project folder includes the downloadable PBIX report, six dashboard screensh
 
 ### 4. Student Management System — Python
 
-[Open project documentation](projects/Student-Management-System/README.md)
+[Open project documentation](https://github.com/jaykumar-analyst/Student-Management-System)
 
 A command-line Python application for managing student records and academic results.
 
