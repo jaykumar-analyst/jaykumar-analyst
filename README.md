@@ -5,7 +5,7 @@ Aspiring Data Analyst with a background in Computer Engineering. I work with Pyt
 - **Location:** Gujarat, India
 - **Education:** Computer Engineering, Neotech Institute of Technology (2020)
 - **Target role:** Entry-Level Data Analyst
-- **Email:** [jaypatel10613@gmail.com](mailto:jaypatel10613@gmail.com)
+- **Email:** [pjay08815@gmail.com](mailto:pjay08815@gmail.com)
 
 ## Skills
 
@@ -53,7 +53,7 @@ Neotech Institute of Technology | 2020
 
 ## Contact
 
-- **Email:** [jaypatel10613@gmail.com](mailto:jaypatel10613@gmail.com)
+- **Email:** [pjay08815@gmail.com](mailto:pjay08815@gmail.com)
 - **GitHub:** [github.com/jaykumar-analyst](https://github.com/jaykumar-analyst)
 - **LinkedIn:** [linkedin.com/in/jay-patel-1b6203456](https://www.linkedin.com/in/jay-patel-1b6203456/)
 
