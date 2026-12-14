@@ -44,7 +44,7 @@ Created an interactive Power BI report to explore sales performance, products, c
 
 Developed a command-line application to register, search, update, and manage student records, enter marks, generate results, and store data in JSON files.
 
-**Tools:** Python, JSON, object-oriented programming, file handling
+**Tools:** Python, JSON, modular programming, file handling
 
 ## Education
 
